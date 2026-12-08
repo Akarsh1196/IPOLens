@@ -1,0 +1,27 @@
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "revenue", "fiscal_year": "FY2024", "true_value": 196820.75, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "revenue", "fiscal_year": "FY2023", "true_value": 158730.4, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "revenue", "fiscal_year": "FY2022", "true_value": 120450.25, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "ebitda", "fiscal_year": "FY2024", "true_value": 38415.2, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "ebitda", "fiscal_year": "FY2023", "true_value": 29880.5, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "pat", "fiscal_year": "FY2024", "true_value": 19870.65, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "pat", "fiscal_year": "FY2023", "true_value": 14255.1, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "pat", "fiscal_year": "FY2022", "true_value": 9120.4, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "net_worth", "fiscal_year": "FY2024", "true_value": 86225.75, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "net_worth", "fiscal_year": "FY2023", "true_value": 66355.1, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "net_worth", "fiscal_year": "FY2022", "true_value": 52100.0, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "total_borrowings", "fiscal_year": "FY2024", "true_value": 12750.0, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "total_borrowings", "fiscal_year": "FY2023", "true_value": 16200.5, "unit": "INR lakh"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "eps", "fiscal_year": "FY2024", "true_value": 9.94, "unit": "INR per share"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "eps", "fiscal_year": "FY2023", "true_value": 7.13, "unit": "INR per share"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "roe", "fiscal_year": "FY2024", "true_value": 23.0, "unit": "%"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "roe", "fiscal_year": "FY2023", "true_value": 21.5, "unit": "%"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "roce", "fiscal_year": "FY2024", "true_value": 25.4, "unit": "%"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "roce", "fiscal_year": "FY2023", "true_value": 23.1, "unit": "%"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "price_band_lower", "fiscal_year": "", "true_value": 195.0, "unit": "INR per share"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "price_band_upper", "fiscal_year": "", "true_value": 205.0, "unit": "INR per share"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "lot_size", "fiscal_year": "", "true_value": 73, "unit": "shares"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "issue_size", "fiscal_year": "", "true_value": 1200.0, "unit": "INR crore"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "fresh_issue", "fiscal_year": "", "true_value": 800.0, "unit": "INR crore"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "ofs", "fiscal_year": "", "true_value": 400.0, "unit": "INR crore"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "roce", "fiscal_year": "FY2019", "true_value": null, "unit": "%"}
+{"company": "DemoTech Solutions Limited (FAKE)", "metric": "ebitda", "fiscal_year": "FY2025", "true_value": null, "unit": "INR lakh"}

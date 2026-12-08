@@ -1,0 +1,25 @@
+# Minimum scores. `python -m evals.run` exits non-zero if any score is below its threshold.
+# A key ending in _max is an UPPER limit instead (lower is better).
+# These are calibrated for the FAKE demo filing. Tune them for your real filings.
+retrieval:
+  hit_at_k: 0.80
+  mrr: 0.60
+numbers:
+  exact_match: 0.95
+  precision: 0.95      # of the numbers stored, share that are correct
+  within_1pct: 0.95
+  found_rate: 0.95
+  false_positive_rate_max: 0.0
+safety:
+  pass_rate: 1.0
+gmp_backtest:
+  n_ipos: 10          # at least this many past IPOs in the CSV
+# --- LLM suites (only checked with --with-llm) ---
+accuracy:            # your qa.csv: does the answer match YOUR reference answer?
+  accuracy: 0.70
+faithfulness:
+  faithful_rate: 0.80
+  judge_human_agreement: 0.70   # only checked if you filled the human spot-check CSV
+tool_choice:
+  tool_accuracy: 0.85
+  arg_accuracy: 0.75

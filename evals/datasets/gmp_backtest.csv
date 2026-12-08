@@ -1,0 +1,15 @@
+# DEMO DATA - ALL FAKE. These IPOs and numbers are invented to test the backtest code.
+# Replace with real rows from public records (see docs/EVALS.md). Never invent real-looking GMP values.
+company,upper_price,gmp,listing_price,day1_close,listing_date,gmp_source,note,is_demo
+FakeCo Alpha (DEMO),100,25,128,131,2024-01-10,demo,fake,true
+FakeCo Beta (DEMO),250,40,262,255,2024-02-05,demo,fake,true
+FakeCo Gamma (DEMO),80,0,80,83,2024-02-20,demo,fake,true
+FakeCo Delta (DEMO),500,-15,490,478,2024-03-12,demo,fake,true
+FakeCo Epsilon (DEMO),150,60,195,201,2024-04-02,demo,fake,true
+FakeCo Zeta (DEMO),320,10,312,305,2024-04-25,demo,fake,true
+FakeCo Eta (DEMO),120,-6,126,130,2024-05-14,demo,fake,true
+FakeCo Theta (DEMO),210,35,241,246,2024-06-03,demo,fake,true
+FakeCo Iota (DEMO),90,18,101,99,2024-06-27,demo,fake,true
+FakeCo Kappa (DEMO),400,-30,372,360,2024-07-19,demo,fake,true
+FakeCo Lambda (DEMO),175,22,190,194,2024-08-08,demo,fake,true
+FakeCo Mu (DEMO),60,8,66,64,2024-09-02,demo,fake,true

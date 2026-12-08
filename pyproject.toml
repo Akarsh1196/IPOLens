@@ -1,0 +1,41 @@
+[project]
+name = "ipolens"
+version = "0.1.0"
+description = "IPO and financial-filing analysis: RAG + MCP server + eval suite"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.165.2",
+  "uvicorn==0.55.0",
+  "pydantic-settings==2.16.4",
+  "sqlalchemy==2.1.10",
+  "pymupdf==2.2",
+  "pdfplumber==0.11.11",
+  "chromadb==1.5.9",
+  "mcp==1.30.0",
+  "anthropic==2.17.0",
+  "python-multipart==0.0.34",
+  "pyyaml==6.0.4",
+  "httpx==0.29.0",
+]
+
+[project.optional-dependencies]
+# Real semantic embeddings (downloads torch + a model on first use, ~500MB).
+embeddings = ["sentence-transformers>=3,<6"]  # optional; not pinned exactly because it is not part of the tested default setup
+dev = ["pytest==9.2.0", "ruff==0.17.6", "pre-commit==4.7.0", "pip-audit==2.10.1", "detect-secrets==1.5.0"]
+
+[tool.setuptools.packages.find]
+include = ["app*", "evals*", "sample_data*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]  # E501: the formatter wraps code; long strings are fine
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B017"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

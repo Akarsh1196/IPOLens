@@ -1,0 +1,33 @@
+# Secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data: database, uploads, vector store
+data/
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+
+# Eval reports are generated (a sample is kept)
+evals/reports/*
+!evals/reports/.gitkeep
+!evals/reports/SAMPLE_REPORT.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

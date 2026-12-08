@@ -1,0 +1,14 @@
+{"user_question": "Which companies do you have filings for?", "expected_tool": "list_companies", "expected_args": {}}
+{"user_question": "What is DemoTech's revenue for FY2024?", "expected_tool": "get_financials", "expected_args": {"company_id": "@DemoTech", "metric": "revenue", "fiscal_year": "FY2024"}}
+{"user_question": "What is the net worth of DemoTech?", "expected_tool": "get_financials", "expected_args": {"company_id": "@DemoTech", "metric": "net_worth"}}
+{"user_question": "What are the main risk factors for DemoTech?", "expected_tool": "search_filing", "expected_args": {"company_id": "@DemoTech"}}
+{"user_question": "What does Trojan Labs manufacture?", "expected_tool": "search_filing", "expected_args": {"company_id": "@Trojan"}}
+{"user_question": "What is the price band and lot size for DemoTech's IPO?", "expected_tool": "get_ipo_details", "expected_args": {"company_id": "@DemoTech"}}
+{"user_question": "When does the DemoTech IPO open?", "expected_tool": "get_ipo_details", "expected_args": {"company_id": "@DemoTech"}}
+{"user_question": "What is the latest GMP for DemoTech?", "expected_tool": "get_gmp", "expected_args": {"company_id": "@DemoTech"}}
+{"user_question": "Show me the GMP history of DemoTech", "expected_tool": "get_gmp", "expected_args": {"company_id": "@DemoTech", "include_history": true}}
+{"user_question": "How accurate has GMP been historically at predicting listings?", "expected_tool": "gmp_backtest_summary", "expected_args": {}}
+{"user_question": "Compare DemoTech and Trojan Labs on revenue", "expected_tool": "compare_companies", "expected_args": {"company_ids": ["@DemoTech", "@Trojan"], "metrics": ["revenue"]}}
+{"user_question": "What is DemoTech's ROCE in FY2023?", "expected_tool": "get_financials", "expected_args": {"company_id": "@DemoTech", "metric": "roce", "fiscal_year": "FY2023"}}
+{"user_question": "How will DemoTech use the proceeds of the issue?", "expected_tool": "search_filing", "expected_args": {"company_id": "@DemoTech"}}
+{"user_question": "What is the EPS of DemoTech?", "expected_tool": "get_financials", "expected_args": {"company_id": "@DemoTech", "metric": "eps"}}

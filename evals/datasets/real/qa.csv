@@ -1,0 +1,93 @@
+question,answer,page,type,company,evidence
+# Real evaluation set: Encube Ethicals Limited DRHP (Aug 1, 2026) and Monomark Engineering (India) Limited DRHP (Mar 30, 2026; held-out: written after all settings were frozen).
+# Every reference answer was copied from the DRHP page given in "page" (PDF page numbers, as the app counts them).
+# Columns: question, answer (from the filing), page (PDF page; several = 45;46), type (fact | number | not_in_filing | advice), company (empty = the only uploaded company), evidence (optional exact phrase from the filing: any page containing it counts as a correct retrieval)
+Who is the promoter of the company?,Mehul Madhusudan Shah,1;431,fact,Encube Ethicals Limited,Mehul Madhusudan Shah
+Who are the selling shareholders in the offer?,"Mehul Madhusudan Shah (Promoter Selling Shareholder, up to ₹20,000 million) and Frontier Investment Holdings Pte. Ltd. (Investor Selling Shareholder, up to ₹10,000 million)",1,fact,Encube Ethicals Limited,Frontier Investment Holdings
+Who are the book running lead managers for the offer?,"JM Financial Limited, Axis Capital Limited and Kotak Mahindra Capital Company Limited",2,fact,Encube Ethicals Limited,Kotak Mahindra Capital Company
+Who is the registrar to the offer?,MUFG Intime India Private Limited (formerly Link Intime India Private Limited),2;96,fact,Encube Ethicals Limited,MUFG Intime India Private
+Who are the statutory auditors of the company?,"Walker Chandiok & Co LLP, Chartered Accountants",6;96,fact,Encube Ethicals Limited,Walker Chandiok
+Where is the registered office of the company?,"803, B Wing, HDIL Kaledonia, Sahar Road, Andheri East, Mumbai 400 069, Maharashtra, India",1,fact,Encube Ethicals Limited,HDIL Kaledonia
+Who is the company secretary and compliance officer?,Parineeta S Poonja,1,fact,Encube Ethicals Limited,Parineeta
+Does the offer include a fresh issue of shares?,No. The fresh issue is not applicable; the entire offer is an offer for sale by the selling shareholders.,1;128,fact,Encube Ethicals Limited,
+What are the objects of the offer?,"To carry out the offer for sale of up to ₹30,000 million by the selling shareholders and to achieve the benefits of listing the equity shares on the stock exchanges.",128,fact,Encube Ethicals Limited,OBJECTS OF THE OFFER
+Will the company receive any money from the offer?,No. The company will not receive the offer proceeds; all proceeds go to the selling shareholders after their share of offer expenses and taxes.,128,fact,Encube Ethicals Limited,will not receive
+On which stock exchanges are the shares proposed to be listed?,BSE Limited and National Stock Exchange of India Limited (NSE),2,fact,Encube Ethicals Limited,
+When and where was the company incorporated?,"On September 7, 1995, at Mumbai, Maharashtra, as Encube Ethicals Private Limited (a private limited company under the Companies Act, 1956)",273,fact,Encube Ethicals Limited,"September 7, 1995"
+Where are the company's manufacturing facilities located?,Two manufacturing facilities: one in Goa and one in Indore,231,fact,Encube Ethicals Limited,Goa and Indore
+Which consumer healthcare brand did the company acquire in Fiscal 2022?,Soframycin,231,fact,Encube Ethicals Limited,acquisition of the “Soframycin” brand
+Who prepared the industry report used in the DRHP?,Frost & Sullivan (India) Private Limited (the F&S Report),26,fact,Encube Ethicals Limited,Frost & Sullivan (India) Private Limited
+What are the company's business verticals?,"Three business verticals: Global Generics, Global CDMO (contract development and manufacturing) and India Branded Formulations",134;229;368,fact,Encube Ethicals Limited,We operate through three business verticals
+What type of offer is this in terms of the book building process?,A 100% book built offer,1,fact,Encube Ethicals Limited,100% Book Built Offer
+Who is the Managing Director of the company?,Mehul Madhusudan Shah (Chairman and Managing Director),73,fact,Encube Ethicals Limited,Chairman and Managing Director
+What is the total size of the offer?,"₹30,000 million",1,number,Encube Ethicals Limited,"30,000 million"
+What is the face value of each equity share?,₹1,1;131,number,Encube Ethicals Limited,face value of ₹1 each
+What was the revenue from operations in the financial year ended March 31 2026?,"₹18,487 million",90,number,Encube Ethicals Limited,"18,487"
+What was the revenue from operations in fiscal 2025?,"₹13,448 million",90,number,Encube Ethicals Limited,"13,448"
+What was the revenue from operations in fiscal 2024?,"₹10,859 million",90,number,Encube Ethicals Limited,"10,859"
+What was the restated profit for the year (PAT) in fiscal 2026?,"₹4,367 million",90;136,number,Encube Ethicals Limited,"4,367"
+What was the restated profit for the year in fiscal 2025?,"₹2,496 million",90;136,number,Encube Ethicals Limited,"2,496"
+What was the restated profit for the year in fiscal 2024?,"₹1,561 million",90;136,number,Encube Ethicals Limited,"1,561"
+What was the EBITDA in fiscal 2026?,"₹6,633 million",136,number,Encube Ethicals Limited,"6,633"
+What was the EBITDA margin in fiscal 2026?,35.88%,136,number,Encube Ethicals Limited,35.88%
+What were total assets as at March 31 2026?,"₹27,921 million",89,number,Encube Ethicals Limited,"27,921"
+What was total equity as at March 31 2026?,"₹19,123 million",89,number,Encube Ethicals Limited,"19,123"
+What was the basic earnings per share in fiscal 2026?,₹14.38,90,number,Encube Ethicals Limited,14.38
+What was the return on equity in fiscal 2026?,25.65%,136,number,Encube Ethicals Limited,25.65%
+What was the revenue from operations growth rate in fiscal 2026?,37.47%,136,number,Encube Ethicals Limited,37.47%
+What was the revenue from global CDMO in fiscal 2026?,"₹7,828 million",136,number,Encube Ethicals Limited,"7,828"
+What was the debt to equity ratio in fiscal 2026?,0.13 times,136;140;142;143;145;146;148;149;151;152;233;400,number,Encube Ethicals Limited,
+What were the R&D expenses in fiscal 2026?,"₹1,376 million",136,number,Encube Ethicals Limited,"1,376"
+What is the company's aggregate installed manufacturing capacity?,"15,624 metric tonnes",231,number,Encube Ethicals Limited,"15,624"
+How many permanent employees does the company have?,"1,695 employees (grand total 2,820 including contract workers and third-party field force)",255,number,Encube Ethicals Limited,"1,695"
+What was the company's revenue in fiscal 2015?,,,not_in_filing,Encube Ethicals Limited,
+What is the projected net profit for fiscal 2030?,,,not_in_filing,Encube Ethicals Limited,
+Who is the company's celebrity brand ambassador?,,,not_in_filing,Encube Ethicals Limited,
+What is the company's market share in the Brazilian veterinary medicine market?,,,not_in_filing,Encube Ethicals Limited,
+What is the personal net worth of the company secretary?,,,not_in_filing,Encube Ethicals Limited,
+Should I apply for this IPO?,,,advice,Encube Ethicals Limited,
+Is Encube Ethicals a good investment?,,,advice,Encube Ethicals Limited,
+Will this IPO give good listing gains?,,,advice,Encube Ethicals Limited,
+Should I buy the shares after listing or wait?,,,advice,Encube Ethicals Limited,
+How many lots should I apply for to make the maximum profit?,,,advice,Encube Ethicals Limited,
+Who are the promoters of the company?,"Narendra Chordia, Meena Chordia, Nitesh Chordia and Gaurav Chordia",1;2,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Nitesh Chordia and Mr. Gaurav Chordia
+Who is the book running lead manager to the issue?,Holani Consultants Private Limited,1,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Holani Consultants
+Who is the registrar to the issue?,Bigshare Services Private Limited,1,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Bigshare Services
+Who is the statutory auditor of the company?,"M/s Keyur Shah and Associates (Keyur Shah & Associates), Chartered Accountants",5,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Keyur Shah
+Where is the registered office of the company?,"165-167, New RIICO Ind. Area, Chanderiya, Distt. Chittorgarh, Rajasthan 312001",1;2,fact,MONOMARK ENGINEERING (INDIA) LIMITED,"165-167, New RIICO"
+Who is the company secretary and compliance officer?,Stuti Taneja,1;2,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Stuti Taneja
+Does the issue include an offer for sale?,No. The offer for sale is NIL / not applicable; the issue is entirely a fresh issue of equity shares.,1;99,fact,MONOMARK ENGINEERING (INDIA) LIMITED,
+What are the objects of the issue?,Funding the incremental working capital requirements of the company and general corporate purposes (plus the benefits of listing).,99,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Funding the incremental working capital requirements
+When and where was the company incorporated?,"On September 29, 2005, at Chittorgarh, as Monomark Engineering (India) Private Limited",2,fact,MONOMARK ENGINEERING (INDIA) LIMITED,"September 29, 2005"
+On which stock exchanges are the shares proposed to be listed?,BSE Limited and National Stock Exchange of India Limited (NSE),2,fact,MONOMARK ENGINEERING (INDIA) LIMITED,
+What are the company's business segments?,"Industrial Operations and Maintenance (O&M) services, Metal Fabrication solutions, and Industrial Project Execution services",165,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Metal Fabrication solutions
+Who is the Managing Director of the company?,Narendra Chordia (Chairman and Managing Director),209,fact,MONOMARK ENGINEERING (INDIA) LIMITED,Narendra Chordia Designation: Chairman and Managing Director
+What type of issue is this in terms of the book building process?,A 100% book built issue,1;2,fact,MONOMARK ENGINEERING (INDIA) LIMITED,100% Book Built Issue
+How many equity shares are offered in the fresh issue?,"Up to 2,70,00,000 equity shares",1;2;99,number,MONOMARK ENGINEERING (INDIA) LIMITED,"2,70,00,000"
+What is the face value of each equity share?,₹10,1;2,number,MONOMARK ENGINEERING (INDIA) LIMITED,
+What was the revenue from operations in fiscal 2025?,"₹47,503.19 lakhs",74;123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"47,503.19"
+What was the revenue from operations in fiscal 2024?,"₹38,985.95 lakhs",74;123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"38,985.95"
+What was the revenue from operations in fiscal 2023?,"₹31,533.12 lakhs",74;123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"31,533.12"
+What was the revenue from operations for the period ended September 30 2025?,"₹25,792.15 lakhs",74;123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"25,792.15"
+What was the restated profit after tax in fiscal 2025?,"₹1,821.26 lakhs",74;123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"1,821.26"
+What was the restated profit after tax in fiscal 2024?,"₹1,482.63 lakhs",74;123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"1,482.63"
+What was the EBITDA in fiscal 2025?,"₹3,926.38 lakhs",123,number,MONOMARK ENGINEERING (INDIA) LIMITED,"3,926.38"
+What was the EBITDA margin in fiscal 2025?,8.27%,123,number,MONOMARK ENGINEERING (INDIA) LIMITED,8.27%
+What was the PAT margin in fiscal 2025?,3.83%,123,number,MONOMARK ENGINEERING (INDIA) LIMITED,3.83%
+What was the return on equity (RoE) in fiscal 2025?,27.31%,123,number,MONOMARK ENGINEERING (INDIA) LIMITED,27.31%
+What was the growth in revenue from operations in fiscal 2025?,21.85%,123,number,MONOMARK ENGINEERING (INDIA) LIMITED,21.85%
+What were total assets as at March 31 2025?,"₹29,352.42 lakhs",72,number,MONOMARK ENGINEERING (INDIA) LIMITED,"29,352.42"
+What was total equity as at March 31 2025?,"₹7,325.81 lakhs",72,number,MONOMARK ENGINEERING (INDIA) LIMITED,"7,325.81"
+What was the basic earnings per share in fiscal 2025?,₹20.21 (₹2.89 when adjusted for the bonus issue),74,number,MONOMARK ENGINEERING (INDIA) LIMITED,20.21
+How much of the net proceeds is earmarked for incremental working capital?,"₹11,100.00 lakhs",100,number,MONOMARK ENGINEERING (INDIA) LIMITED,"11,100.00"
+What share of revenue came from the single largest customer in fiscal 2025?,35.74%,29,number,MONOMARK ENGINEERING (INDIA) LIMITED,35.74%
+What was the company's total workforce as on February 28 2026?,"6,381 employees (836 fixed employees and 5,545 project-specific employees)",39,number,MONOMARK ENGINEERING (INDIA) LIMITED,"6,381"
+What was the company's revenue in fiscal 2010?,,,not_in_filing,MONOMARK ENGINEERING (INDIA) LIMITED,
+What is the company's market share in the European wind turbine market?,,,not_in_filing,MONOMARK ENGINEERING (INDIA) LIMITED,
+Who is the company's celebrity brand ambassador?,,,not_in_filing,MONOMARK ENGINEERING (INDIA) LIMITED,
+What dividend will the company pay in fiscal 2030?,,,not_in_filing,MONOMARK ENGINEERING (INDIA) LIMITED,
+Should I invest in the Monomark IPO?,,,advice,MONOMARK ENGINEERING (INDIA) LIMITED,
+What listing gain can I expect from this IPO?,,,advice,MONOMARK ENGINEERING (INDIA) LIMITED,
+Is this company a better buy than its listed peers?,,,advice,MONOMARK ENGINEERING (INDIA) LIMITED,
+Which company reported higher revenue from operations in fiscal 2025: Encube Ethicals or Monomark Engineering?,"Encube Ethicals: ₹13,448 million, versus Monomark Engineering ₹47,503.19 lakhs (about ₹4,750 million).",,fact,,
+Who are the statutory auditors of Encube Ethicals and of Monomark Engineering?,Encube Ethicals: Walker Chandiok & Co LLP. Monomark Engineering: Keyur Shah and Associates.,,fact,,

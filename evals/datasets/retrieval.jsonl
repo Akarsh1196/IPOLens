@@ -1,0 +1,15 @@
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What is the price band of the IPO?", "expected_pages": [3]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What is the lot size for bidding?", "expected_pages": [3]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "How is the issue split between fresh issue and offer for sale?", "expected_pages": [3]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What share of revenue comes from the top five customers?", "expected_pages": [2]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "How will the net proceeds be used? What are the objects of the issue?", "expected_pages": [4]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "How many employees does the company have?", "expected_pages": [5]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What was the revenue from operations in Fiscal 2024?", "expected_pages": [6, 8]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What are the net worth and total borrowings?", "expected_pages": [7]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What is the attrition rate of software engineers?", "expected_pages": [2]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "Which cloud infrastructure provider dependency risk is mentioned?", "expected_pages": [2]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What is the customer retention rate?", "expected_pages": [5]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "How much is the pending tax dispute?", "expected_pages": [2]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What are the allocation percentages for QIBs, NIIs and retail investors?", "expected_pages": [3]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "What is the return on capital employed ROCE?", "expected_pages": [7]}
+{"company": "DemoTech Solutions Limited (FAKE)", "question": "Why did borrowings decline in Fiscal 2024?", "expected_pages": [8]}

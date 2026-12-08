@@ -1,0 +1,14 @@
+services:
+  ipolens:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"   # reachable only from this computer
+    env_file:
+      - .env                    # secrets are injected at runtime, never baked into the image
+    environment:
+      HOST: 0.0.0.0             # inside the container; the port mapping above keeps it local
+      DATA_DIR: /data
+    volumes:
+      - ipolens-data:/data
+volumes:
+  ipolens-data:
